@@ -1,0 +1,243 @@
+# Copyright (C) 2021 Gelato
+# This file is distributed under the same license as the Partners Storefronts Integration for WooCommerce plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Partners Storefronts Integration for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trunk\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-27T14:55:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.4.0\n"
+"X-Domain: partners-storefronts-integration-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: templates/main.php:5
+#: templates/main.php:60
+msgid "Partners Storefronts Integration for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://www.storefrontsconnect.com/"
+msgstr ""
+
+#. Description of the plugin
+msgid "This plugin helps to connect your WooCommerce store with Partners Storefronts ."
+msgstr ""
+
+#. Author of the plugin
+msgid "Gelato"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://gelato.com"
+msgstr ""
+
+#: includes/PartnersStorefrontsMain.php:34
+msgid "Dashboard"
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:63
+msgid "Calculate shipping rates based on %s shipping costs."
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:80
+msgid "%s shipping method"
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:84
+#: includes/PartnersStorefrontsShipping.php:93
+msgid "Enable"
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:89
+msgid "%s live shipping rates"
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:97
+msgid "Woocommerce rates"
+msgstr ""
+
+#: includes/PartnersStorefrontsShipping.php:100
+msgid "Disable standard Woocommerce rates for products fulfilled by %s"
+msgstr ""
+
+#: includes/Pages/PartnersStorefrontsPage.php:21
+msgid "Home"
+msgstr ""
+
+#: includes/Pages/PartnersStorefrontsPage.php:26
+#: templates/status.php:20
+msgid "Status"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:21
+msgid "WordPress Permalinks"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:22
+msgid "Make sure that permalinks are NOT set to \"plain\" under Settings > Permalinks. Select any setting other than \"Plain\"."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:30
+msgid "WooCommerce Webhooks"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:31
+msgid "Partners Storefronts requires webhooks to be setup in WooCommerce to update store, products and orders."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:39
+msgid "WooCommerce Partners Storefronts API keys are set and valid."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:40
+msgid "Partners Storefronts needs access to WooCommerce API. Please try reconnecting if the status is failed."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:48
+msgid "Check connection with Partners Storefronts."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:49
+msgid "Verify that API connection between Partners Storefronts and WooCommerce site is accessible."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:57
+msgid "Write permissions"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:58
+msgid "Verify that you have sufficient access for Partners Storefronts to upload mockups. Please contact your website hosting provider if the status is failed."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:66
+msgid "PHP memory limit"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:67
+msgid "Verify that allocated memory for PHP is at least 128MB. Please contact your website hosting provider if the status is failed."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:72
+msgid "PHP script time limit"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:73
+msgid "Verify that PHP script execution time limit is set to at least 30 seconds. Please contact your website hosting provider if the status is failed."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:78
+msgid "Check SSL"
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:79
+msgid "Verify that SSL is setup and working correctly."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:84
+msgid "Check site redirection."
+msgstr ""
+
+#: includes/StatusChecker/PartnersStorefrontsStatusChecker.php:85
+msgid "If your site is configured with redirection to another URL, there might be some issues. Usually, this happens with incorrect HTTP to HTTPS redirects or yourdomain.com to www.yourdomain.com. Please check your settings."
+msgstr ""
+
+#: templates/main.php:16
+msgid "24/7 support anywhere, anytime"
+msgstr ""
+
+#: templates/main.php:17
+msgid "Our customer support team works relentlessly to help you scale your business and get the most out of the platform."
+msgstr ""
+
+#: templates/main.php:27
+msgid "Contact Support"
+msgstr ""
+
+#: templates/main.php:40
+msgid "Check out our Help Center"
+msgstr ""
+
+#: templates/main.php:41
+msgid "Are you experiencing technical issues? You will find answers to many questions and video tutorials."
+msgstr ""
+
+#: templates/main.php:52
+msgid "Go to Help Center"
+msgstr ""
+
+#: templates/main.php:61
+msgid "You're almost done"
+msgstr ""
+
+#: templates/main.php:62
+msgid "Just a few more steps to connect your WooCommerce store to Partners Storefronts"
+msgstr ""
+
+#: templates/main.php:63
+msgid "Connect to Partners Storefronts"
+msgstr ""
+
+#: templates/status.php:9
+msgid "Please copy the information below and send it to support. Thank you!"
+msgstr ""
+
+#: templates/status.php:12
+msgid "Copy"
+msgstr ""
+
+#: templates/status.php:18
+msgid "Name"
+msgstr ""
+
+#: templates/status.php:19
+msgid "Description"
+msgstr ""
+
+#: templates/status.php:33
+msgid "How to fix"
+msgstr ""
+
+#: templates/status.php:43
+msgid "OK"
+msgstr ""
+
+#: templates/status.php:45
+msgid "WARNING"
+msgstr ""
+
+#: templates/status.php:47
+msgid "FAIL"
+msgstr ""
+
+#: templates/status.php:49
+msgid "SKIPPED"
+msgstr ""
+
+#: templates/status.php:73
+msgid "Reset plugin"
+msgstr ""
+
+#: includes/Pages/PartnersStorefrontsStatusPage.php:34
+msgid "Log is copied."
+msgstr ""
+
+#: includes/Pages/PartnersStorefrontsStatusPage.php:35
+msgid "Could not copy automatically. Please select the log text and copy it manually."
+msgstr ""
+
+#: includes/PartnersStorefrontsMain.php:43
+msgid "Sorry, you are not allowed to reset this plugin."
+msgstr ""
+
+#: includes/PartnersStorefrontsMain.php:118
+msgid "Sorry, you cannot reset this plugin."
+msgstr ""
+
+#: partners-storefronts-integration-for-woocommerce.php:75
+msgid "Partners Storefronts Integration for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
