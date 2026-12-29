@@ -8,7 +8,7 @@ if (!defined('ABSPATH')) {
  * Plugin Name: Partners Storefronts Integration for WooCommerce
  * Plugin URI: https://www.storefrontsconnect.com/
  * Description: This plugin helps to connect your WooCommerce store with Partners Storefronts .
- * Version: 1.0.1
+ * Version: 1.0.3
  * Requires Plugins: woocommerce
  * Author: Gelato
  * Author URI: https://gelato.com
@@ -16,7 +16,7 @@ if (!defined('ABSPATH')) {
  * Text Domain: partners-storefronts-integration-for-woocommerce
  */
 
-define('PARTNERS_STOREFRONTS_VERSION', '1.0.1');
+define('PARTNERS_STOREFRONTS_VERSION', '1.0.3');
 define('PARTNERS_STOREFRONTS_MINIMUM_WP_VERSION', '4.7');
 
 if (!function_exists('add_action')) {
@@ -57,11 +57,14 @@ class PartnersStorefrontsPlugin
         require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/Pages/PartnersStorefrontsStatusPage.php';
         require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/StatusChecker/PartnersStorefrontsStatusChecker.php';
         require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/PartnersStorefrontsApiClientFactory.php';
+        require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/PartnersStorefrontsOrderLocale.php';
+        require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/PartnersStorefrontsRequestSigner.php';
         require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/PartnersStorefrontsShipping.php';
         require_once PARTNERS_STOREFRONTS_PLUGIN_DIR . 'includes/PartnersStorefrontsShippingApiClient.php';
 
         PartnersStorefrontsMain::init();
         PartnersStorefrontsShipping::init();
+        PartnersStorefrontsOrderLocale::init();
     }
 
     public static function get_asset_path()

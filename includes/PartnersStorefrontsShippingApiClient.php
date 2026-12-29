@@ -17,14 +17,27 @@ class PartnersStorefrontsShippingApiClient
 
     public function calculate_flat_rates(array $rateRequestDto): array
     {
-        $response = wp_remote_post(
-            $this->url . PartnersStorefrontsApiClientFactory::API_FLAT_RATE_SHIPPING_URL,
-            [
-                'timeout' => 60,
-                'headers' => $this->buildHeaders(),
-                'body' => json_encode($rateRequestDto),
-            ]
+        return $this->post_rates(PartnersStorefrontsApiClientFactory::API_FLAT_RATE_SHIPPING_URL, $rateRequestDto);
+    }
+
+    public function calculate_live_rates(array $rateRequestDto): array
+    {
+        return $this->post_rates(PartnersStorefrontsApiClientFactory::API_LIVE_RATE_SHIPPING_URL, $rateRequestDto);
+    }
+
+    private function post_rates($path, array $rateRequestDto): array
+    {
+        // Signed over the exact bytes that are sent
+        $body = json_encode($rateRequestDto);
+        $headers = array_merge(
+            $this->buildHeaders(),
+            (new PartnersStorefrontsRequestSigner())->get_headers('POST', $path, $body)
         );
+
+        $send = function (array $headers) use ($path, $body) {
+            return $this->send($path, $headers, $body);
+        };
+        $response = PartnersStorefrontsRequestSigner::send_with_unsigned_retry($headers, $send);
 
         if (wp_remote_retrieve_response_code($response) == 200) {
             return json_decode(wp_remote_retrieve_body($response), true);
@@ -33,22 +46,16 @@ class PartnersStorefrontsShippingApiClient
         return [];
     }
 
-    public function calculate_live_rates(array $rateRequestDto): array
+    private function send($path, array $headers, $body)
     {
-        $response = wp_remote_post(
-            $this->url . PartnersStorefrontsApiClientFactory::API_LIVE_RATE_SHIPPING_URL,
+        return wp_remote_post(
+            $this->url . $path,
             [
                 'timeout' => 60,
-                'headers' => $this->buildHeaders(),
-                'body' => json_encode($rateRequestDto),
+                'headers' => $headers,
+                'body' => $body,
             ]
         );
-
-        if (wp_remote_retrieve_response_code($response) == 200) {
-            return json_decode(wp_remote_retrieve_body($response), true);
-        }
-
-        return [];
     }
 
     private function buildHeaders(): array

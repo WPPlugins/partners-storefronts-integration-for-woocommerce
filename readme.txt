@@ -7,7 +7,7 @@ Author URI: https://gelato.com/
 Contributors: gelatoapi
 Requires at least: 4.7
 Tested up to: 7.1
-Stable tag: 1.0.1
+Stable tag: 1.0.3
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -83,6 +83,12 @@ When you open the plugin **Status** screen (or when the plugin checks whether co
 4. Partners Storefronts shipping settings
 
 == Changelog ==
+
+= 1.0.3 =
+* Save the shopper's language on the order, so shipping notes can be sent in that language
+
+= 1.0.2 =
+* Sign shipping rate and connection health requests to Gelato with the store's webhook secret
 
 = 1.0.1 =
 * Deactivating or deleting the plugin removes its WooCommerce API keys and webhooks, including when WooCommerce is inactive

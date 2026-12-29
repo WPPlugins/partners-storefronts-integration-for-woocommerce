@@ -209,10 +209,17 @@ class PartnersStorefrontsStatusChecker
     private function test_connection_from_partners_storefronts()
     {
         $url = PartnersStorefrontsApiClientFactory::API_HOST . PartnersStorefrontsApiClientFactory::API_STATUS_URL;
-        $response = wp_remote_get(
-            $url . '?host=' . rawurlencode(get_option('home'))
-                . '&appHandle=' . rawurlencode(PartnersStorefrontsConfig::APP_HANDLE)
+        $home = (string) get_option('home');
+        $url .= '?host=' . rawurlencode($home) . '&appHandle=' . rawurlencode(PartnersStorefrontsConfig::APP_HANDLE);
+        $headers = (new PartnersStorefrontsRequestSigner())->get_headers(
+            'GET',
+            PartnersStorefrontsApiClientFactory::API_STATUS_URL,
+            PartnersStorefrontsRequestSigner::connection_health_payload($home, PartnersStorefrontsConfig::APP_HANDLE)
         );
+        $send = function (array $headers) use ($url) {
+            return wp_remote_get($url, ['headers' => $headers]);
+        };
+        $response = PartnersStorefrontsRequestSigner::send_with_unsigned_retry($headers, $send);
         $bodyResponse = wp_remote_retrieve_body($response);
         $responseCode = wp_remote_retrieve_response_code($response);
 
